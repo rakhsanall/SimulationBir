@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\aboutus\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\aboutus\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|c:\\users\\student\\desktop\\simulyasiya1mpa101\\simulyasiya1mpa101\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{324E775B-DDCF-49B9-9F28-02F0302541B1}|Simulyasiya1MPA101\\Simulyasiya1MPA101.csproj|solutionrelative:simulyasiya1mpa101\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Models\\AppUser.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T06:18:39.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T06:18:04.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\appsettings.json",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\appsettings.json",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\appsettings.json",
+              "RelativeToolTip": "Simulyasiya1MPA101\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T04:25:23.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T06:05:31.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Models\\Product.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T06:05:06.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:57:53.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:55:45.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:55:32.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:51:28.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:35:02.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Program.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Program.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:19:22.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADIBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:33:21.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Simulyasiya1MPA101\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-12T05:17:35.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFwBAAAAAAAAAAAIwI4BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T05:32:15.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:31:46.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:32:02.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:31:38.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\AboutUs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\AboutUs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\AboutUs\\Index.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\AboutUs\\Index.cshtml",
+              "ViewState": "AgIAANUAAAAAAAAAAADwvxEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:31:29.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:29:56.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:29:39.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:28:30.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:27:54.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:30:38.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AboutUsController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\AboutUsController.cs",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Controllers\\AboutUsController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Controllers\\AboutUsController.cs",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Controllers\\AboutUsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:30:14.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Simulyasiya1MPA101\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\Simulyasiya1MPA101\\Simulyasiya1MPA101\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Simulyasiya1MPA101\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T04:28:11.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
